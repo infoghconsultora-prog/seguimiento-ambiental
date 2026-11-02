@@ -696,7 +696,7 @@ const BACKEND_ESPEJO = 'https://script.google.com/macros/s/AKfycbw_7WlQUa1MWjrtA
 // nueva, en vez de quedarse corriendo el código con el que cargó para
 // siempre — el mismo problema que causó el enjambre de sesiones vencidas del
 // 14/09: un arreglo desplegado no le llega a nadie que no recargue.
-const FRONTEND_VERSION = '2026-10-09T14:20';
+const FRONTEND_VERSION = '2026-11-02T13:00';
 
 let idToken = null;
 
@@ -1331,7 +1331,8 @@ const PEND_EMOJI = { negro:'⚫', rojo:'🔴', naranja:'🟠', amarillo:'🟡', 
 
 function auditoriasPendientes(){
   return window.PAYLOAD.empresas
-    .filter(e => e.auditoria && ORDEN_PEND[e.auditoria.estado] !== undefined)
+    // Las empresas con el servicio en pausa (p. ej. FRAM) no se auditan: no van a la lista ni a WhatsApp.
+    .filter(e => !e.pausada && e.auditoria && ORDEN_PEND[e.auditoria.estado] !== undefined)
     .map(e => ({ empresa:e.empresa, ...e.auditoria }))
     .sort((a,b)=>
       ORDEN_PEND[a.estado] - ORDEN_PEND[b.estado] ||
