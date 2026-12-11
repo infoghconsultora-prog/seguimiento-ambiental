@@ -281,29 +281,40 @@
     font-size:12.5px; padding:6px 12px; border-radius:var(--r-pill); cursor:pointer; }
   .fechas-renovacion button:disabled{ opacity:.5; cursor:default; }
   .fechas-renovacion button.sec{ background:var(--gray-5); color:var(--label-2); }
-  .btn-buscar-drive, .btn-cargar-drive{ display:inline-flex; align-items:center; gap:6px; border:none; cursor:pointer;
-    font:inherit; font-size:13px; font-weight:600; padding:7px 13px; border-radius:var(--r-pill);
-    background:var(--gray-5); color:var(--label-2); }
-  .btn-buscar-drive:hover{ color:var(--accent-ink); background:var(--verde-bg); }
-  .btn-cargar-drive{ background:var(--accent); color:#fff; margin-left:8px; }
-  .doc-intro{ font-size:14px; line-height:19px; color:var(--label-2); padding:12px 2px 10px; }
-  .doc-lista{ display:flex; flex-direction:column; gap:8px; }
-  .doc-fila{ background:var(--surface); border-radius:var(--r-md); padding:10px 12px; border:2px solid transparent; }
-  .doc-fila.on{ border-color:var(--accent); }
-  .doc-cab{ display:flex; align-items:flex-start; gap:9px; cursor:pointer; font-size:14px; line-height:19px; font-weight:600; }
-  .doc-cab input{ width:18px; height:18px; flex:0 0 auto; accent-color:var(--accent); margin:0; }
+  .tile-mas{ display:flex; align-items:center; gap:12px; text-align:left; cursor:pointer; font:inherit;
+    margin-top:12px; padding:13px 18px 13px 14px; border-radius:var(--r-md);
+    border:1.5px dashed var(--label-3); background:transparent; color:var(--label); }
+  .tile-mas:hover{ border-color:var(--accent); background:var(--verde-bg); }
+  .tile-mas b{ display:block; font-size:14px; line-height:18px; font-weight:600; }
+  .tile-mas small{ display:block; font-size:12px; line-height:16px; color:var(--label-2); }
+  .mas-circulo{ width:34px; height:34px; flex:0 0 auto; border-radius:var(--r-pill); background:var(--accent);
+    color:#fff; display:inline-flex; align-items:center; justify-content:center; }
+  .exp-barra{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:12px 0 10px; }
+  .exp-volver, .exp-sin{ border:none; background:var(--gray-5); color:var(--label); cursor:pointer;
+    font:inherit; font-size:13px; font-weight:600; padding:8px 13px; border-radius:var(--r-pill); }
+  .exp-ruta{ font-size:13px; color:var(--label-2); overflow-wrap:anywhere; }
+  .exp-lista{ display:flex; flex-direction:column; gap:5px; }
+  .exp-item{ display:flex; align-items:center; gap:10px; text-align:left; border:none; cursor:pointer;
+    background:var(--surface); color:var(--label); font:inherit; font-size:14px; line-height:18px; font-weight:600;
+    padding:11px 12px; border-radius:var(--r-sm); }
+  .exp-item:hover{ background:color-mix(in srgb,var(--accent) 14%,var(--surface)); }
+  .exp-item .icon{ flex:0 0 auto; width:18px; height:18px; color:var(--label-2); }
+  .exp-item.es-carpeta .icon{ color:var(--accent-ink); }
+  .exp-nombre{ flex:1 1 auto; min-width:0; overflow-wrap:anywhere; }
+  .exp-meta{ flex:0 0 auto; font-weight:400; font-size:12px; color:var(--label-2); }
+  .es-carpeta .exp-meta{ font-size:18px; }
+  .exp-ok{ display:flex; align-items:center; gap:8px; background:var(--verde-bg); color:var(--accent-ink);
+    font-size:13px; font-weight:600; padding:9px 12px; border-radius:var(--r-sm); margin-bottom:8px; }
+  .exp-pie{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:14px; }
+  .doc-fila{ background:var(--surface); border-radius:var(--r-md); padding:12px 14px; }
+  .doc-cab{ display:flex; align-items:flex-start; gap:9px; font-size:14px; line-height:19px; font-weight:600; }
   .doc-nombre{ flex:1 1 auto; min-width:0; overflow-wrap:anywhere; }
-  .doc-ruta{ font-size:12px; color:var(--label-2); margin:2px 0 0 27px; overflow-wrap:anywhere; }
-  .doc-fila .fechas-renovacion{ margin-left:27px; }
+  .doc-ruta{ font-size:12px; color:var(--label-2); margin-top:3px; }
   .doc-fila .fechas-renovacion select, .doc-fila .fechas-renovacion input[type=date], .doc-ya select{ background:var(--gray-5); }
-  .doc-ya{ margin:8px 0 0 27px; font-size:12.5px; color:var(--label-2); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .doc-ya{ margin-top:10px; font-size:12.5px; color:var(--label-2); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
   .doc-ya[hidden]{ display:none; }
   .doc-ya select{ font:inherit; padding:4px 6px; border:none; border-radius:var(--r-sm); color:var(--label); }
-  .doc-extra{ display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
-  .doc-extra .sec, .doc-aviso .sec{ border:none; background:var(--gray-5); color:var(--label-2); cursor:pointer;
-    font:inherit; font-size:13px; font-weight:600; padding:8px 13px; border-radius:var(--r-pill); }
-  .doc-pie{ position:sticky; bottom:-20px; display:flex; align-items:center; justify-content:flex-end; gap:12px;
-    background:var(--bg); padding:12px 0 20px; margin:6px 0 -20px; }
+  .doc-pie{ display:flex; align-items:center; justify-content:flex-end; gap:12px; margin-top:14px; }
   .doc-aviso{ margin-right:auto; font-size:13px; color:var(--label-2); }
   .btn-cargar{ border:none; background:var(--accent); color:#fff; cursor:pointer; font:inherit; font-size:15px;
     font-weight:600; padding:11px 20px; border-radius:var(--r-md); flex:0 0 auto; }
@@ -723,7 +734,7 @@ const BACKEND_ESPEJO = 'https://script.google.com/macros/s/AKfycbw_7WlQUa1MWjrtA
 // nueva, en vez de quedarse corriendo el código con el que cargó para
 // siempre — el mismo problema que causó el enjambre de sesiones vencidas del
 // 14/09: un arreglo desplegado no le llega a nadie que no recargue.
-const FRONTEND_VERSION = '2026-12-11T12:00';
+const FRONTEND_VERSION = '2026-12-11T14:00';
 
 let idToken = null;
 
@@ -789,15 +800,13 @@ function subirAlBackend(file, extra){
  *    aunque lleguen varias veces, así que también pueden reintentarse sin
  *    duplicar un cambio, un archivo ni un mail.
  */
-const ACCIONES_LECTURA = { getData:1, getCarpetas:1, getLogos:1, getVersion:1, listarInformes:1, listarCarpetasNuevas:1, buscarDocumentos:1 };
+const ACCIONES_LECTURA = { getData:1, getCarpetas:1, getLogos:1, getVersion:1, listarInformes:1, listarCarpetasNuevas:1, abrirCarpeta:1 };
 
 // escalones: ms (desde el primer pedido) en que arranca cada intento paralelo.
 // max: tope de intentos. porIntento: corte de cada uno. tope: corte de todo.
 const PLAN_LECTURA   = { escalones:[0, 4000, 8000, 13000, 20000], max:5, porIntento:25000, tope:50000 };
 const PLAN_SONDEO    = { escalones:[0, 5000],               max:2, porIntento:15000, tope:22000 };
 const PLAN_ESCRITURA = { escalones:[0, 12000, 24000],       max:3, porIntento:30000, tope:55000 };
-// Recorrer toda la carpeta de una empresa puede tardar 20 s: se le da más aire.
-const PLAN_BUSQUEDA  = { escalones:[0, 10000, 25000],       max:3, porIntento:45000, tope:65000 };
 // Un archivo grande no se manda tres veces en paralelo: solo se reintenta si falló.
 const PLAN_SUBIDA    = { escalones:[0],                     max:3, porIntento:100000, tope:240000 };
 
@@ -814,7 +823,6 @@ function nuevoRequestId(){
 function llamarBackend(action, extra){
   const lectura = !!ACCIONES_LECTURA[action];
   const plan = action === 'getVersion' ? PLAN_SONDEO
-             : action === 'buscarDocumentos' ? PLAN_BUSQUEDA
              : lectura ? PLAN_LECTURA
              : action === 'subirArchivo' ? PLAN_SUBIDA : PLAN_ESCRITURA;
   const cuerpo = Object.assign({ action, idToken }, extra || {});
@@ -1676,8 +1684,7 @@ function render(empresas){
          </div>`
       : emp.items.length
         ? `<div class="empty-hint">Sin habilitaciones cruciales cargadas.</div>`
-        : `<div class="empty-hint">Esta empresa todavía no tiene habilitaciones en el panel.
-             <button type="button" class="btn-cargar-drive">${ico('refrescar')} Cargarlas desde su carpeta de Drive</button></div>`;
+        : `<div class="empty-hint">Esta empresa todavía no tiene habilitaciones en el panel.</div>`;
 
     const n2Html = n2.length
       ? `<div class="tiles">${n2.map(tileHtml).join('')}</div>`
@@ -1704,13 +1711,18 @@ function render(empresas){
         </div>
         <div class="company-summary">
           ${carpetas.carpeta ? `<a class="folder-btn" href="${escapeHtml(carpetas.carpeta)}" target="_blank" rel="noopener" title="Carpeta de la empresa en Drive" aria-label="Carpeta de la empresa en Drive">${ico('carpeta')}</a>` : ''}
-          <button type="button" class="btn-buscar-drive" title="Busca en la carpeta de la empresa los archivos que todavía no están en el panel">${ico('refrescar')} Buscar en Drive</button>
+          <button type="button" class="folder-btn btn-actualizar-carpetas" title="Volver a buscar las carpetas de esta empresa" aria-label="Actualizar carpetas">${ico('refrescar')}</button>
           ${emp.pausada
             ? `<span class="badge gris"><span class="dot gris"></span>Servicio pausado</span>`
             : `<span class="badge ${peor}"><span class="dot ${peor}"></span>${badgeLabel}</span>`}
         </div>
       </div>
-      <div class="company-body">${gruposHtml}</div>
+      <div class="company-body">${gruposHtml}
+        <button type="button" class="tile-mas">
+          <span class="mas-circulo">${ico('mas')}</span>
+          <span><b>Agregar habilitación</b><small>Elegí el archivo en la carpeta de Drive</small></span>
+        </button>
+      </div>
       <div class="toggles">
         <button class="toggle-btn btn-n2" type="button">Municipalidad y bomberos <span class="chev">${ico('chevron')}</span></button>
         <button class="toggle-btn btn-n3" type="button">Info adicional <span class="chev">${ico('chevron')}</span></button>
@@ -1743,9 +1755,27 @@ function render(empresas){
     if(card.classList.contains('show-n2')) card.querySelector('.btn-n2').classList.add('active');
     if(card.classList.contains('show-n3')) card.querySelector('.btn-n3').classList.add('active');
 
-    // Vuelve a mirar la carpeta de la empresa: subcarpetas y archivos nuevos.
-    card.querySelectorAll('.btn-buscar-drive, .btn-cargar-drive').forEach(b=>
-      b.addEventListener('click', ()=> abrirBusquedaDrive(emp.empresa)));
+    // Vuelve a buscar Predio/Transporte/Hidráulica/Auditorías de esta
+    // empresa por si le crearon o renombraron carpetas en Drive.
+    const btnActualizarCarpetas = card.querySelector('.btn-actualizar-carpetas');
+    btnActualizarCarpetas.addEventListener('click', ()=>{
+      btnActualizarCarpetas.classList.add('girando');
+      btnActualizarCarpetas.disabled = true;
+      llamarBackend('actualizarCarpetas', { empresa: emp.empresa }).then(r=>{
+        if(r.ok){
+          emp.carpetas = r.carpetas;
+          aplicar();
+        } else {
+          btnActualizarCarpetas.classList.remove('girando');
+          btnActualizarCarpetas.disabled = false;
+        }
+      }).catch(()=>{
+        btnActualizarCarpetas.classList.remove('girando');
+        btnActualizarCarpetas.disabled = false;
+      });
+    });
+
+    card.querySelector('.tile-mas').addEventListener('click', ()=> abrirCarpetaEmpresa(emp.empresa));
 
     // CUIT y contacto: doble clic para editar, Enter guarda, Esc cancela.
     card.querySelectorAll('.datos-empresa .v').forEach(celda=>{
@@ -2251,41 +2281,86 @@ function marcarLogoClaro(img){
  * están en el panel). El backend la registra y agrega su bloque al final de la
  * planilla de habilitaciones; las habilitaciones se cargan ahí.
  */
-/* ---------------- habilitaciones desde la carpeta de Drive ----------------
- * Busca en la carpeta de la empresa los archivos que todavía no están
- * enlazados, propone qué es cada uno y cuándo vence (leyendo los nombres) y,
- * con la confirmación de la persona, los carga en la planilla. Si ya hay una
- * habilitación de ese tipo, la actualiza en vez de duplicarla.
+/* ------------- agregar una habilitación desde la carpeta de Drive -------------
+ * La tarjeta "+" abre la carpeta de la empresa acá mismo: se navega, se toca
+ * un archivo y se confirma qué es y cuándo vence (viene precargado según el
+ * nombre). Si ya hay una habilitación de ese tipo, se actualiza esa.
  */
-let busquedaActual = 0;
+let turnoCarpeta = 0;
 const HIDRAULICAS = { 'CAD':1, 'Concesión':1, 'Captación':1, 'Descarga de efluente cloacal':1 };
 
-function abrirBusquedaDrive(nombre){
-  const turno = ++busquedaActual;
-  const overlay = document.getElementById('modalOverlay');
-  const cont = document.getElementById('modalLista');
+function abrirCarpetaEmpresa(empresa){
   document.getElementById('modalCard').classList.add('ancho');
   document.getElementById('modalPie').style.display = 'none';
-  document.getElementById('modalTitulo').textContent = nombre + ' · archivos en Drive';
-  cont.innerHTML = '<div class="empty-hint">Buscando en la carpeta de la empresa… puede tardar unos 20 segundos.</div>';
-  overlay.classList.add('on');
-  const vigente = () => turno === busquedaActual && overlay.classList.contains('on') && !!cont.querySelector('.empty-hint');
+  document.getElementById('modalTitulo').textContent = empresa;
+  document.getElementById('modalOverlay').classList.add('on');
+  // camino: carpetas por las que se fue entrando. vistas: lo ya leído, para que volver sea al instante.
+  verCarpeta({ empresa, camino:[], vistas:{} });
+}
 
-  // De paso se actualizan los accesos a Predio / Transporte / Hidráulica / Auditorías.
-  llamarBackend('actualizarCarpetas', { empresa: nombre }).then(r=>{
-    const emp = r.ok && window.PAYLOAD.empresas.find(e => e.empresa === nombre);
-    if(emp){ emp.carpetas = r.carpetas; aplicar(); }
-  }).catch(()=>{});
+function barraCarpeta(est){
+  const ruta = ['Carpeta de la empresa'].concat(est.camino.map(c => c.nombre)).join(' / ');
+  return `<div class="exp-barra">
+    ${est.camino.length ? '<button type="button" class="exp-volver">← Volver</button>' : ''}
+    <span class="exp-ruta">${escapeHtml(ruta)}</span></div>`;
+}
 
-  llamarBackend('buscarDocumentos', { empresa: nombre }).then(r=>{
+function verCarpeta(est, aviso){
+  const turno = ++turnoCarpeta;
+  const cont = document.getElementById('modalLista');
+  const actual = est.camino[est.camino.length - 1];
+  const clave = actual ? actual.id : '';
+  const enlazarVolver = ()=>{
+    const b = cont.querySelector('.exp-volver');
+    if(b) b.addEventListener('click', ()=>{ est.camino.pop(); verCarpeta(est); });
+  };
+  const vigente = ()=> turno === turnoCarpeta && !!cont.querySelector('.exp-barra') &&
+    document.getElementById('modalOverlay').classList.contains('on');
+
+  const pintar = r =>{
+    const carpetas = r.carpetas.map((c,i)=>
+      `<button type="button" class="exp-item es-carpeta" data-i="${i}">${ico('carpeta')}
+         <span class="exp-nombre">${escapeHtml(c.nombre)}</span><span class="exp-meta">›</span></button>`).join('');
+    const archivos = r.archivos.map((a,i)=>
+      `<button type="button" class="exp-item es-archivo" data-i="${i}">${ico('doc')}
+         <span class="exp-nombre">${escapeHtml(a.nombre)}</span>
+         <span class="exp-meta">${a.enlazado ? '<b>Ya en el panel</b> · ' : ''}${fmtFecha(a.fecha)}</span></button>`).join('');
+    cont.innerHTML = barraCarpeta(est) +
+      (aviso ? `<div class="exp-ok" role="status">${ico('check')} <span>${escapeHtml(aviso)}</span></div>` : '') +
+      (carpetas || archivos
+        ? `<div class="exp-lista">${carpetas}${archivos}</div>`
+        : '<div class="empty-hint">Esta carpeta está vacía.</div>') +
+      (r.completo ? '' : '<div class="empty-hint">Hay más archivos: abrí la carpeta en Drive para verlos todos.</div>') +
+      `<div class="exp-pie">
+         <a class="doc-link" href="${escapeHtml(r.carpeta.url)}" target="_blank" rel="noopener">Abrir en Drive</a>
+         <button type="button" class="exp-sin">Cargar una sin archivo</button>
+       </div>`;
+    cont.scrollTop = 0;
+    enlazarVolver();
+    cont.querySelectorAll('.es-carpeta').forEach(b => b.addEventListener('click', ()=>{
+      est.camino.push(r.carpetas[Number(b.dataset.i)]);
+      verCarpeta(est);
+    }));
+    cont.querySelectorAll('.es-archivo').forEach(b => b.addEventListener('click', ()=>
+      formularioHabilitacion(est, r, r.archivos[Number(b.dataset.i)])));
+    cont.querySelector('.exp-sin').addEventListener('click', ()=> formularioHabilitacion(est, r, null));
+  };
+
+  if(est.vistas[clave]){ pintar(est.vistas[clave]); return; }
+  cont.innerHTML = barraCarpeta(est) + '<div class="empty-hint">Abriendo la carpeta…</div>';
+  enlazarVolver();
+  const fallo = texto =>{
+    cont.innerHTML = barraCarpeta(est) +
+      `<div class="empty-hint">${escapeHtml(texto)} <button type="button" class="exp-sin">Probar de nuevo</button></div>`;
+    enlazarVolver();
+    cont.querySelector('.exp-sin').addEventListener('click', ()=> verCarpeta(est, aviso));
+  };
+  llamarBackend('abrirCarpeta', { empresa: est.empresa, carpetaId: clave || null }).then(r=>{
     if(!vigente()) return;
-    if(!r.ok){ cont.innerHTML = `<div class="empty-hint">${escapeHtml(r.detalle || 'No se pudo leer la carpeta.')}</div>`; return; }
-    pintarBusqueda(nombre, r);
-  }).catch(()=>{
-    if(!vigente()) return;
-    cont.innerHTML = '<div class="empty-hint">No se pudo conectar. <button type="button" class="btn-cargar-drive">Probar de nuevo</button></div>';
-    cont.querySelector('button').addEventListener('click', ()=> abrirBusquedaDrive(nombre));
-  });
+    if(!r.ok){ fallo(r.detalle || 'No se pudo abrir la carpeta.'); return; }
+    est.vistas[clave] = r;
+    pintar(r);
+  }).catch(()=>{ if(vigente()) fallo('No se pudo conectar.'); });
 }
 
 // La habilitación del panel que corresponde a ese tipo, si ya existe.
@@ -2298,36 +2373,22 @@ function habExistente(emp, tipos, tipo, seccion, expediente){
   return iguales.find(i => expediente && i.expediente === expediente) || iguales[0] || null;
 }
 
-function pintarBusqueda(nombre, r){
-  const emp = window.PAYLOAD.empresas.find(e => e.empresa === nombre) || { items:[] };
+// archivo = null para cargar una habilitación que todavía no tiene archivo.
+function formularioHabilitacion(est, carpeta, archivo){
+  turnoCarpeta++;
   const cont = document.getElementById('modalLista');
-  const sugeridos = r.documentos.filter(d => d.sugerido);
-  const otros = r.documentos.filter(d => !d.sugerido);
-
-  // Se marca solo lo que se entiende bien: con tipo y fecha, y de cada tipo
-  // únicamente el que vence más tarde (los demás son los anteriores).
-  const mejores = {};
-  sugeridos.forEach(d=>{
-    if(!d.habilitacion || !d.vencimiento) return;
-    const k = d.habilitacion + '|' + d.seccion;
-    if(!mejores[k] || d.vencimiento > mejores[k].vencimiento) mejores[k] = d;
-  });
-  const marcado = d => {
-    if(!d.habilitacion || mejores[d.habilitacion + '|' + d.seccion] !== d) return false;
-    const ya = habExistente(emp, r.tipos, d.habilitacion, d.seccion, d.expediente);
-    return !ya || !ya.vencimiento || d.vencimiento > ya.vencimiento;
-  };
-
-  const fila = (d, on) => `
-    <div class="doc-fila${on ? ' on' : ''}" data-id="${escapeHtml(d.id || '')}" data-exp="${escapeHtml(d.expediente || '')}">
-      <label class="doc-cab">
-        <input type="checkbox" class="doc-check"${on ? ' checked' : ''}>
-        <span class="doc-nombre">${d.id ? escapeHtml(d.nombre) : 'Habilitación sin archivo'}</span>
-        ${d.id ? `<a class="doc-link" href="${escapeHtml(d.url)}" target="_blank" rel="noopener">ver</a>` : ''}
-      </label>
-      ${d.id ? `<div class="doc-ruta">${escapeHtml(d.ruta || 'Carpeta de la empresa')} · modificado ${fmtFecha(d.fecha)}</div>` : ''}
+  const emp = window.PAYLOAD.empresas.find(e => e.empresa === est.empresa) || { items:[] };
+  const d = archivo || { seccion:'PREDIO' };
+  cont.innerHTML = `
+    <div class="exp-barra"><button type="button" class="exp-volver">← Volver a la carpeta</button></div>
+    <div class="doc-fila">
+      <div class="doc-cab">
+        <span class="doc-nombre">${archivo ? escapeHtml(archivo.nombre) : 'Habilitación sin archivo'}</span>
+        ${archivo ? `<a class="doc-link" href="${escapeHtml(archivo.url)}" target="_blank" rel="noopener">ver</a>` : ''}
+      </div>
+      ${archivo && archivo.enlazado ? '<div class="doc-ruta">Este archivo ya está enlazado en el panel.</div>' : ''}
       <div class="fechas-renovacion">
-        <label>Es <select class="doc-tipo"><option value="">Elegí…</option>${r.tipos.map(([v,l])=>
+        <label>Es <select class="doc-tipo"><option value="">Elegí…</option>${carpeta.tipos.map(([v,l])=>
           `<option value="${escapeHtml(v)}"${v === d.habilitacion ? ' selected' : ''}>${escapeHtml(l)}</option>`).join('')}</select></label>
         <label>Sección <select class="doc-seccion">
           <option value="PREDIO"${d.seccion !== 'TRANSPORTE' ? ' selected' : ''}>Predio</option>
@@ -2336,104 +2397,50 @@ function pintarBusqueda(nombre, r){
       </div>
       <div class="doc-ya" hidden><span></span>
         <select class="doc-accion"><option value="renovar">Actualizar esa</option><option value="aparte">Cargar otra aparte</option></select></div>
-    </div>`;
-
-  const intro = sugeridos.length
-    ? 'Revisá lo que encontré y dejá marcado lo que quieras cargar al panel.'
-    : r.documentos.length
-      ? 'No reconocí ninguna habilitación por el nombre. Podés elegirla entre todos los archivos.'
-      : 'No hay archivos nuevos en la carpeta de esta empresa.';
-
-  cont.innerHTML = `
-    <div class="doc-intro">${intro}${r.completo ? '' : ' La carpeta es muy grande y no llegué a revisarla entera.'}
-      <a class="doc-link" href="${escapeHtml(r.carpeta)}" target="_blank" rel="noopener">Abrir carpeta</a></div>
-    <div class="doc-lista">${sugeridos.map(d => fila(d, marcado(d))).join('')}</div>
-    <div class="doc-extra">
-      ${otros.length ? `<button type="button" class="sec btn-otros">Ver los otros ${otros.length} archivos</button>` : ''}
-      <button type="button" class="sec btn-manual">+ Cargar una sin archivo</button>
     </div>
-    <div class="doc-pie"><span class="doc-aviso" role="status"></span><button type="button" class="btn-cargar"></button></div>`;
+    <div class="doc-pie"><span class="doc-aviso" role="status"></span><button type="button" class="btn-cargar">Cargar al panel</button></div>`;
 
-  const lista = cont.querySelector('.doc-lista');
-  const btn = cont.querySelector('.btn-cargar');
-  const aviso = cont.querySelector('.doc-aviso');
-  const contar = ()=>{
-    const n = lista.querySelectorAll('.doc-check:checked').length;
-    btn.textContent = n ? `Cargar ${n} al panel` : 'Cargar al panel';
-    btn.disabled = !n;
+  const q = sel => cont.querySelector(sel);
+  let existente = null;
+  const revisar = ()=>{
+    existente = habExistente(emp, carpeta.tipos, q('.doc-tipo').value, q('.doc-seccion').value, d.expediente);
+    q('.doc-ya').hidden = !existente;
+    if(existente) q('.doc-ya span').textContent = `Ya está en el panel «${existente.label}»` +
+      (existente.vencimiento ? ` (vence ${fmtFecha(existente.vencimiento)}).` : ' (sin vencimiento).');
   };
-  const revisarFila = el => {
-    const ya = habExistente(emp, r.tipos, el.querySelector('.doc-tipo').value,
-                            el.querySelector('.doc-seccion').value, el.dataset.exp);
-    const caja = el.querySelector('.doc-ya');
-    caja.hidden = !ya;
-    el.dataset.fila = ya ? ya.fila : '';
-    if(ya) caja.querySelector('span').textContent = `Ya está en el panel «${ya.label}»` +
-      (ya.vencimiento ? ` (vence ${fmtFecha(ya.vencimiento)}).` : ' (sin vencimiento).');
-  };
-  const enlazar = el => {
-    const check = el.querySelector('.doc-check');
-    check.addEventListener('change', ()=>{ el.classList.toggle('on', check.checked); contar(); });
-    el.querySelectorAll('.doc-tipo, .doc-seccion').forEach(x => x.addEventListener('change', ()=> revisarFila(el)));
-    // Completar un dato es señal de que se quiere cargar.
-    el.querySelectorAll('.doc-tipo, .doc-venc').forEach(x => x.addEventListener('change', ()=>{
-      check.checked = true; el.classList.add('on'); contar();
-    }));
-    revisarFila(el);
-  };
-  const agregar = (html) => {
-    lista.insertAdjacentHTML('beforeend', html);
-    enlazar(lista.lastElementChild);
-  };
-  lista.querySelectorAll('.doc-fila').forEach(enlazar);
-  contar();
+  q('.doc-tipo').addEventListener('change', revisar);
+  q('.doc-seccion').addEventListener('change', revisar);
+  revisar();
+  q('.exp-volver').addEventListener('click', ()=> verCarpeta(est));
 
-  const btnOtros = cont.querySelector('.btn-otros');
-  if(btnOtros) btnOtros.addEventListener('click', ()=>{
-    otros.forEach(d => agregar(fila(d, false)));
-    btnOtros.remove();
-  });
-  cont.querySelector('.btn-manual').addEventListener('click', ()=>{
-    agregar(fila({ seccion:'PREDIO' }, true));
-    contar();
-    lista.lastElementChild.scrollIntoView({ block:'nearest' });
-  });
-
+  const btn = q('.btn-cargar'), aviso = q('.doc-aviso');
   btn.addEventListener('click', ()=>{
-    const habilitaciones = [];
-    for(const el of lista.querySelectorAll('.doc-fila')){
-      if(!el.querySelector('.doc-check').checked) continue;
-      const h = {
-        archivoId: el.dataset.id || null,
-        habilitacion: el.querySelector('.doc-tipo').value,
-        seccion: el.querySelector('.doc-seccion').value,
-        vencimiento: el.querySelector('.doc-venc').value || null,
-        expediente: el.dataset.exp || null
-      };
-      if(el.dataset.fila && el.querySelector('.doc-accion').value === 'renovar') h.fila = Number(el.dataset.fila);
-      const falta = !h.habilitacion ? 'Falta elegir qué es una de las marcadas.'
-        : (h.fila && !h.vencimiento) ? 'Para actualizar una que ya está, poné el vencimiento nuevo.'
-        : (h.fila && habilitaciones.some(x => x.fila === h.fila)) ? 'Hay dos archivos marcados para actualizar la misma: dejá uno.'
-        : '';
-      if(falta){ aviso.textContent = falta; el.scrollIntoView({ block:'center', behavior:'smooth' }); return; }
-      habilitaciones.push(h);
-    }
-    if(habilitaciones.length > 30){ aviso.textContent = 'Cargá de a 30 como máximo.'; return; }
+    const h = {
+      archivoId: archivo ? archivo.id : null,
+      habilitacion: q('.doc-tipo').value,
+      seccion: q('.doc-seccion').value,
+      vencimiento: q('.doc-venc').value || null,
+      expediente: d.expediente || null
+    };
+    if(existente && q('.doc-accion').value === 'renovar') h.fila = existente.fila;
+    if(!h.habilitacion){ aviso.textContent = 'Elegí qué es.'; return; }
+    if(h.fila && !h.vencimiento){ aviso.textContent = 'Para actualizar la que ya está, poné el vencimiento nuevo.'; return; }
+    const nombreTipo = q('.doc-tipo').selectedOptions[0].textContent;
     btn.disabled = true;
     aviso.textContent = 'Cargando…';
-    llamarBackend('cargarHabilitaciones', { empresa: nombre, habilitaciones }).then(res=>{
+    const sigueAca = ()=> btn.isConnected && document.getElementById('modalOverlay').classList.contains('on');
+    llamarBackend('cargarHabilitaciones', { empresa: est.empresa, habilitaciones:[h] }).then(res=>{
       if(!res.ok){ btn.disabled = false; aviso.textContent = res.detalle || 'No se pudo cargar.'; return; }
-      document.getElementById('modalOverlay').classList.remove('on');
-      const partes = [];
-      if(res.nuevas) partes.push(res.nuevas === 1 ? '1 habilitación cargada' : `${res.nuevas} habilitaciones cargadas`);
-      if(res.renovadas) partes.push(res.renovadas === 1 ? '1 actualizada' : `${res.renovadas} actualizadas`);
-      avisoBarra(partes.join(' · '), 4000);
-      return cargarDatos();
+      if(archivo) archivo.enlazado = true;
+      const hecho = `«${nombreTipo}» ${res.renovadas ? 'actualizada' : 'cargada'}`;
+      avisoBarra(hecho, 3500);
+      return cargarDatos().catch(()=>{}).then(()=>{
+        if(sigueAca()) verCarpeta(est, hecho + '. Podés elegir otro archivo o cerrar.');
+      });
     }).catch(()=>{
-      // Puede haberse guardado igual: volver a buscar muestra lo que falta.
-      aviso.innerHTML = 'No tuve respuesta. <button type="button" class="sec">Volver a buscar</button>';
-      aviso.querySelector('button').addEventListener('click', ()=> abrirBusquedaDrive(nombre));
-      cargarDatos();
+      // Puede haberse guardado igual: no se deja reintentar a ciegas.
+      aviso.textContent = 'No tuve respuesta. Cerrá y fijate en la tarjeta antes de cargarla de nuevo.';
+      cargarDatos().catch(()=>{});
     });
   });
 }
@@ -2470,7 +2477,7 @@ function iniciarAgregarEmpresa(){
         <button type="button" class="btn-confirmar-emp">Agregar empresa</button>
         <button type="button" class="sec volver">Elegir otra</button>
       </div>
-      <div class="linea" style="font-weight:400">Después de agregarla se buscan sus habilitaciones en la carpeta de Drive.</div>`);
+      <div class="linea" style="font-weight:400">Después se abre su carpeta para que elijas los archivos de sus habilitaciones.</div>`);
     enlazarCerrar();
     panel.querySelector('.volver').addEventListener('click', ()=>{ cerrar(); btn.click(); });
     const ok = panel.querySelector('.btn-confirmar-emp');
@@ -2486,7 +2493,7 @@ function iniciarAgregarEmpresa(){
           refrescarCarpetas();
           const tarjeta = Array.from(document.querySelectorAll('#companies .company')).find(x=> x.dataset.empresa === res.empresa);
           if(tarjeta) tarjeta.scrollIntoView({ behavior:'smooth', block:'center' });
-          abrirBusquedaDrive(res.empresa);
+          abrirCarpetaEmpresa(res.empresa);
         });
       }).catch(()=>{ ok.disabled = false; avisoBarra('No se pudo agregar la empresa. Probá de nuevo.'); });
     });
